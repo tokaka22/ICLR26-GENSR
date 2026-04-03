@@ -1,1 +1,1 @@
-The code was organized and released before March.
+Refer to https://github.com/SR-Store/ICLR26-GenSR
